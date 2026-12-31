@@ -132,6 +132,7 @@ The most popular, actively-maintained WooCommerce and WordPress plugins, grouped
 ### Shipping & Tax
 
 - [Flexible Shipping](https://wordpress.org/plugins/flexible-shipping/) - Table-rate shipping that calculates costs based on cart weight, total or custom rules.
+- [Liebreich XRechnung & ZUGFeRD for WooCommerce](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd) - Local-first GPLv2+ plugin generating German XRechnung 3.0.2 (UBL 2.1) and ZUGFeRD 2.3 (CII) B2B e-invoices with HPOS and Block Checkout support.
 - [WooCommerce Shipping](https://wordpress.org/plugins/woocommerce-shipping/) - Official plugin that prints discounted labels and compares live USPS, UPS and DHL rates.
 - [WooCommerce Tax](https://wordpress.org/plugins/woocommerce-services/) - Official plugin that automates sales tax calculation by jurisdiction at checkout.
 
